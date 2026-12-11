@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# editors, system files
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# raw downloads (1 GB; the game only needs the processed files) and generated caches
+assets/_incoming/
+assets/_cache/
+*.zip
+*.fbx
+
+# --- pictures made while developing (500 MB); docs/screenshots/ is published ---
+docs/asset_pass/
+docs/characters/
+docs/ep1_pass/
+docs/ep3_story/
+docs/forest_pass/
+docs/highlight/
+docs/phase0/
+docs/phase1/
+
+# --- private working notes (remove a line here to publish that file) ---
+CLAUDE.md
+HANDOFF.md
+PUBLISH_PROGRESS.md
+SKILL.md
+SKILL2.md
+EP1_PROGRESS.md
+EP3_PROGRESS.md
+EP3_GAP_LIST.md
+ASSET_SHOPPING_PROMPT.md
+FOREST_GRAPHICS_PROMPT.md
+CAMPFIRE_PRODUCTION_BRIEF.md
+PROJECT_BRIEF.md
+POLISH_PASS.md
+EPISODE1_EXPANSION.md
+EPISODE3_STORY_BIBLE.md
+MINIGAME_SHOOTING_GALLERY.md
+SIGHTINGS_AND_LIVE_CAMERAS.md
+assets/EP1_CGTRADER_WISHLIST.md
+# an older copy of game/skycanyon/
+project2222/
+# the empty repository GitHub Desktop made inside this folder
+/the_forgotten/

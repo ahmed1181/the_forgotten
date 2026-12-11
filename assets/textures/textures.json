@@ -1,0 +1,230 @@
+{
+  "wall": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / damaged_plaster"
+  },
+  "ceiling": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / ceiling_interior"
+  },
+  "woodfloor": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / old_wood_floor"
+  },
+  "floor": {
+    "tex_scale": 2.5,
+    "source": "Poly Haven / concrete_floor_02"
+  },
+  "brick": {
+    "tex_scale": 1.3,
+    "source": "Poly Haven / red_brick_03"
+  },
+  "tile": {
+    "tex_scale": 1.8,
+    "source": "Poly Haven / floor_tiles_06"
+  },
+  "wood": {
+    "tex_scale": 1.2,
+    "source": "Poly Haven / wood_table_worn"
+  },
+  "metal": {
+    "tex_scale": 1.0,
+    "source": "Poly Haven / rusty_metal_02"
+  },
+  "dirt": {
+    "tex_scale": 3.0,
+    "source": "Poly Haven / forest_ground_04"
+  },
+  "bark": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / bark_brown_02"
+  },
+  "shingle": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / roof_slates_02"
+  },
+  "siding": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / weathered_planks"
+  },
+  "carpet": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / dirty_carpet"
+  },
+  "asphalt": {
+    "tex_scale": 3.0,
+    "source": "Poly Haven / asphalt_02"
+  },
+  "gravel": {
+    "tex_scale": 2.5,
+    "source": "Poly Haven / gravel_road"
+  },
+  "concrete": {
+    "tex_scale": 2.5,
+    "source": "Poly Haven / painted_concrete"
+  },
+  "corrugated": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / corrugated_iron"
+  },
+  "burlap": {
+    "tex_scale": 0.35,
+    "source": "Poly Haven / hessian_230"
+  },
+  "leather": {
+    "tex_scale": 0.6,
+    "source": "Poly Haven / fabric_leather_01"
+  },
+  "plaster": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / beige_wall_001"
+  },
+  "plaster_b": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / painted_plaster_wall"
+  },
+  "oakfloor": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / wood_floor_worn"
+  },
+  "laminate": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / laminate_floor_02"
+  },
+  "bathtile": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / interior_tiles"
+  },
+  "garagefloor": {
+    "tex_scale": 3.0,
+    "source": "Poly Haven / garage_floor"
+  },
+  "forest": {
+    "tex_scale": 3.0,
+    "source": "Poly Haven / forest_leaves_02"
+  },
+  "pinebark": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / pine_bark"
+  },
+  "planks": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / raw_plank_wall"
+  },
+  "clapboard": {
+    "tex_scale": 2.5,
+    "source": "Poly Haven / weathered_plank_siding"
+  },
+  "basement": {
+    "tex_scale": 2.5,
+    "source": "Poly Haven / concrete_floor_worn_001"
+  },
+  "cinder": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / brick_wall_006"
+  },
+  "counter": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / kitchen_wood"
+  },
+  "darkwood": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / dark_wooden_planks"
+  },
+  "peeling": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / peeling_painted_wall"
+  },
+  "linoleum": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / old_linoleum_flooring_01"
+  },
+  "dirtytile": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / dirty_tiles"
+  },
+  "whitetile": {
+    "tex_scale": 1.5,
+    "source": "Poly Haven / long_white_tiles"
+  },
+  "cracked": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / worn_cracked_plaster"
+  },
+  "terrazzo": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / terrazzo_tiles"
+  },
+  "wetconcrete": {
+    "tex_scale": 2.5,
+    "source": "Poly Haven / dirty_concrete"
+  },
+  "oldbrick": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / slumped_mortar_brick"
+  },
+  "hospbrick": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / red_brick_03"
+  },
+  "grass": {
+    "tex_scale": 3.0,
+    "source": "Poly Haven / sparse_grass"
+  },
+  "mud": {
+    "tex_scale": 3.0,
+    "source": "Poly Haven / muddy_tracks"
+  },
+  "padded": {
+    "tex_scale": 0.8,
+    "source": "Poly Haven / leather_white"
+  },
+  "paleplaster": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / blue_plaster_weathered"
+  },
+  "decrepit": {
+    "tex_scale": 2.0,
+    "source": "Poly Haven / decrepit_wallpaper"
+  },
+  "wardfloor": {
+    "tex_scale": 1.8,
+    "source": "Poly Haven / worn_tile_floor"
+  },
+  "wallflower": {
+    "tex_scale": 1.0,
+    "source": "Poly Haven / floral_jacquard"
+  },
+  "quilt": {
+    "tex_scale": 0.5,
+    "source": "Poly Haven / gingham_check"
+  },
+  "towel": {
+    "tex_scale": 0.4,
+    "source": "Poly Haven / terry_cloth"
+  },
+  "linen": {
+    "tex_scale": 0.5,
+    "source": "Poly Haven / rough_linen"
+  },
+  "drape": {
+    "tex_scale": 0.6,
+    "source": "Poly Haven / quatrefoil_jacquard_fabric"
+  },
+  "velvet": {
+    "tex_scale": 0.5,
+    "source": "Poly Haven / velour_velvet"
+  },
+  "marble": {
+    "tex_scale": 1.2,
+    "source": "Poly Haven / marble_01"
+  },
+  "splash": {
+    "tex_scale": 0.8,
+    "source": "Poly Haven / rounded_square_tiled_wall"
+  },
+  "polaroids": {
+    "tex_scale": 1.0,
+    "source": "this game (tools/make_polaroids.py)"
+  }
+}

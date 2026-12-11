@@ -1,0 +1,920 @@
+{
+ "amb_rain": {
+  "name": "amb_rain",
+  "id": 238431,
+  "title": "SuburbRain_OutdoorLoop.wav by PhilllChabbb",
+  "author": "PhilllChabbb",
+  "file": "238431_4205952-hq.ogg",
+  "url": "https://freesound.org/people/PhilllChabbb/sounds/238431/",
+  "license": "CC0"
+ },
+ "amb_rain_in": {
+  "name": "amb_rain_in",
+  "id": 242889,
+  "title": "Rain from Indoors - Perfect loop by samesamesame",
+  "author": "samesamesame",
+  "file": "242889_4047489-hq.ogg",
+  "url": "https://freesound.org/people/samesamesame/sounds/242889/",
+  "license": "CC0"
+ },
+ "thunder": {
+  "name": "thunder",
+  "id": 169534,
+  "title": "high thunder suburb 08.wav by klankbeeld",
+  "author": "klankbeeld",
+  "file": "169534_1648170-hq.ogg",
+  "url": "https://freesound.org/people/klankbeeld/sounds/169534/",
+  "license": "CC0"
+ },
+ "hale_keys": {
+  "name": "hale_keys",
+  "id": 321476,
+  "title": "Keys Jangle (Close) by dslrguide",
+  "author": "dslrguide",
+  "file": "321476_5485024-hq.ogg",
+  "url": "https://freesound.org/people/dslrguide/sounds/321476/",
+  "license": "CC0"
+ },
+ "keys_close": {
+  "name": "keys_close",
+  "id": 321483,
+  "title": "Keys Jangle (Far) by dslrguide",
+  "author": "dslrguide",
+  "file": "321483_5485024-hq.ogg",
+  "url": "https://freesound.org/people/dslrguide/sounds/321483/",
+  "license": "CC0"
+ },
+ "hale_lock": {
+  "name": "hale_lock",
+  "id": 407310,
+  "title": "door wood int bathroom open close lock turn nice with old key clicks.wav by kyles",
+  "author": "kyles",
+  "file": "407310_612689-hq.ogg",
+  "url": "https://freesound.org/people/kyles/sounds/407310/",
+  "license": "CC0"
+ },
+ "fluoro_hum": {
+  "name": "fluoro_hum",
+  "id": 638895,
+  "title": "Fluorescent lightbulb hum buzz (Extended) by Developer_Jake",
+  "author": "Developer_Jake",
+  "file": "638895_11418394-hq.ogg",
+  "url": "https://freesound.org/people/Developer_Jake/sounds/638895/",
+  "license": "CC0"
+ },
+ "generator_run": {
+  "name": "generator_run",
+  "id": 182329,
+  "title": "gen_loop.wav by simplen00b",
+  "author": "simplen00b",
+  "file": "182329_3348293-hq.ogg",
+  "url": "https://freesound.org/people/simplen00b/sounds/182329/",
+  "license": "CC0"
+ },
+ "generator_pull": {
+  "name": "generator_pull",
+  "id": 450929,
+  "title": "snowmobile lawnmower generator cord pull start by kyles",
+  "author": "kyles",
+  "file": "450929_612689-hq.ogg",
+  "url": "https://freesound.org/people/kyles/sounds/450929/",
+  "license": "CC0"
+ },
+ "camera_shutter": {
+  "name": "camera_shutter",
+  "id": 271010,
+  "title": "Camera Shutter Click by Kodack",
+  "author": "Kodack",
+  "file": "271010_2276808-hq.ogg",
+  "url": "https://freesound.org/people/Kodack/sounds/271010/",
+  "license": "CC0"
+ },
+ "dart_shot": {
+  "name": "dart_shot",
+  "id": 466310,
+  "title": "Air Rifle by Fission9",
+  "author": "Fission9",
+  "file": "466310_9395330-hq.ogg",
+  "url": "https://freesound.org/people/Fission9/sounds/466310/",
+  "license": "CC0"
+ },
+ "pipe_hit": {
+  "name": "pipe_hit",
+  "id": 455808,
+  "title": "metal pipe or sign sheet hit thud soft resonate.flac by kyles",
+  "author": "kyles",
+  "file": "455808_612689-hq.ogg",
+  "url": "https://freesound.org/people/kyles/sounds/455808/",
+  "license": "CC0"
+ },
+ "chain_rattle": {
+  "name": "chain_rattle",
+  "id": 593458,
+  "title": "Chain rattling by georgesavic",
+  "author": "georgesavic",
+  "file": "593458_11182796-hq.ogg",
+  "url": "https://freesound.org/people/georgesavic/sounds/593458/",
+  "license": "CC0"
+ },
+ "bulldozer_far": {
+  "name": "bulldozer_far",
+  "id": 737208,
+  "title": "Excavator in operation by itinerantmonk108",
+  "author": "itinerantmonk108",
+  "file": "737208_2397507-hq.ogg",
+  "url": "https://freesound.org/people/itinerantmonk108/sounds/737208/",
+  "license": "CC0"
+ },
+ "radio_static": {
+  "name": "radio_static",
+  "id": 476694,
+  "title": "AM radio static by RobertMThomas",
+  "author": "RobertMThomas",
+  "file": "476694_901927-hq.ogg",
+  "url": "https://freesound.org/people/RobertMThomas/sounds/476694/",
+  "license": "CC0"
+ },
+ "piano_note": {
+  "name": "piano_note",
+  "id": 794463,
+  "title": "Upright Piano Remeau up close XY - G4 by Sadiquecat",
+  "author": "Sadiquecat",
+  "file": "794463_5287430-hq.ogg",
+  "url": "https://freesound.org/people/Sadiquecat/sounds/794463/",
+  "license": "CC0"
+ },
+ "wheelchair_roll": {
+  "name": "wheelchair_roll",
+  "id": 389687,
+  "title": "Squeaky Wheels.wav by Shamewap",
+  "author": "Shamewap",
+  "file": "389687_6861640-hq.ogg",
+  "url": "https://freesound.org/people/Shamewap/sounds/389687/",
+  "license": "CC0"
+ },
+ "amb_tunnel": {
+  "name": "amb_tunnel",
+  "id": 177958,
+  "title": "Water Dripping in Cave.wav by Sclolex",
+  "author": "Sclolex",
+  "file": "177958_985466-hq.ogg",
+  "url": "https://freesound.org/people/Sclolex/sounds/177958/",
+  "license": "CC0"
+ },
+ "wind": {
+  "name": "wind",
+  "id": 84914,
+  "title": "wind howl.mp3 by swiftoid",
+  "author": "swiftoid",
+  "file": "84914_854782-hq.ogg",
+  "url": "https://freesound.org/people/swiftoid/sounds/84914/",
+  "license": "CC0"
+ },
+ "collapse": {
+  "name": "collapse",
+  "id": 712918,
+  "title": "building collapse / demolition by greyfeather",
+  "author": "greyfeather",
+  "file": "712918_15139380-hq.ogg",
+  "url": "https://freesound.org/people/greyfeather/sounds/712918/",
+  "license": "CC0"
+ },
+ "hale_breath": {
+  "name": "hale_breath",
+  "id": 538870,
+  "title": "Heavy breath male.WAV by AdrianoAnjos",
+  "author": "AdrianoAnjos",
+  "file": "538870_6801313-hq.ogg",
+  "url": "https://freesound.org/people/AdrianoAnjos/sounds/538870/",
+  "license": "CC0"
+ },
+ "hale_hum": {
+  "name": "hale_hum",
+  "id": 368817,
+  "title": "male_hum.wav by mahakush",
+  "author": "mahakush",
+  "file": "368817_6397583-hq.ogg",
+  "url": "https://freesound.org/people/mahakush/sounds/368817/",
+  "license": "CC0"
+ },
+ "gate_open": {
+  "name": "gate_open",
+  "id": 637583,
+  "title": "gate big rusty metal door garage open heavy creak rattle.flac by kyles",
+  "author": "kyles",
+  "file": "637583_612689-hq.ogg",
+  "url": "https://freesound.org/people/kyles/sounds/637583/",
+  "license": "CC0"
+ },
+ "gal_slide_forward": {
+  "name": "gal_slide_forward",
+  "id": 589849,
+  "title": "Taurus G2c Slide Racking by NoonerBear",
+  "author": "NoonerBear",
+  "file": "589849_3670066-hq.ogg",
+  "url": "https://freesound.org/people/NoonerBear/sounds/589849/",
+  "license": "CC0"
+ },
+ "gal_mag_in": {
+  "name": "gal_mag_in",
+  "id": 880839,
+  "title": "Airsoft 1911 Mag Insert by loganzsound",
+  "author": "loganzsound",
+  "file": "880839_16682330-hq.ogg",
+  "url": "https://freesound.org/people/loganzsound/sounds/880839/",
+  "license": "CC0"
+ },
+ "gal_mag_out": {
+  "name": "gal_mag_out",
+  "id": 812532,
+  "title": "Handgun clip change by CoalescenceGames",
+  "author": "CoalescenceGames",
+  "file": "812532_15622542-hq.ogg",
+  "url": "https://freesound.org/people/CoalescenceGames/sounds/812532/",
+  "license": "CC0"
+ },
+ "gal_level_fail": {
+  "name": "gal_level_fail",
+  "id": 878327,
+  "title": "8-Bit Game Over by Qvantor",
+  "author": "Qvantor",
+  "file": "878327_19512113-hq.ogg",
+  "url": "https://freesound.org/people/Qvantor/sounds/878327/",
+  "license": "CC0"
+ },
+ "gal_level_complete": {
+  "name": "gal_level_complete",
+  "id": 457547,
+  "title": "success.wav by Kenneth_Cooney",
+  "author": "Kenneth_Cooney",
+  "file": "457547_2770604-hq.ogg",
+  "url": "https://freesound.org/people/Kenneth_Cooney/sounds/457547/",
+  "license": "CC0"
+ },
+ "gal_amb_forest": {
+  "name": "gal_amb_forest",
+  "id": 475376,
+  "title": "night_forest_owl.WAV by thom_cookes",
+  "author": "thom_cookes",
+  "file": "475376_9749402-hq.ogg",
+  "url": "https://freesound.org/people/thom_cookes/sounds/475376/",
+  "license": "CC0"
+ },
+ "gal_shot": {
+  "name": "gal_shot",
+  "id": 427592,
+  "title": "9mm pistol shot by michorvath",
+  "author": "michorvath",
+  "file": "427592_3094998-hq.ogg",
+  "url": "https://freesound.org/people/michorvath/sounds/427592/",
+  "license": "CC0"
+ },
+ "gal_miss_ricochet": {
+  "name": "gal_miss_ricochet",
+  "id": 213925,
+  "title": "pistol_riccochet.ogg by Diboz",
+  "author": "Diboz",
+  "file": "213925_3930831-hq.ogg",
+  "url": "https://freesound.org/people/Diboz/sounds/213925/",
+  "license": "CC0"
+ },
+ "gal_casing": {
+  "name": "gal_casing",
+  "id": 210102,
+  "title": "Brass bullet shell casing drop onto concrete, multiple takes by GrayJoy",
+  "author": "GrayJoy",
+  "file": "210102_3278936-hq.ogg",
+  "url": "https://freesound.org/people/GrayJoy/sounds/210102/",
+  "license": "CC0"
+ },
+ "gal_hit_metal": {
+  "name": "gal_hit_metal",
+  "id": 675951,
+  "title": "S31-15 Shooting gallery; hitting metal targets.wav by craigsmith",
+  "author": "craigsmith",
+  "file": "675951_2524442-hq.ogg",
+  "url": "https://freesound.org/people/craigsmith/sounds/675951/",
+  "license": "CC0"
+ },
+ "gal_dryfire": {
+  "name": "gal_dryfire",
+  "id": 881271,
+  "title": "Empty Weapon Dry Fire by Qvantor",
+  "author": "Qvantor",
+  "file": "881271_19512113-hq.ogg",
+  "url": "https://freesound.org/people/Qvantor/sounds/881271/",
+  "license": "CC0"
+ },
+ "meow": {
+  "name": "meow",
+  "id": 110011,
+  "title": "cat meow by tuberatanka",
+  "author": "tuberatanka",
+  "file": "110011_1537422-hq.ogg",
+  "url": "https://freesound.org/people/tuberatanka/sounds/110011/",
+  "license": "CC0"
+ },
+ "purr": {
+  "name": "purr",
+  "id": 508688,
+  "title": "SND_CatPurring_Loop_01.wav by megrez7274",
+  "author": "megrez7274",
+  "file": "508688_10953321-hq.ogg",
+  "url": "https://freesound.org/people/megrez7274/sounds/508688/",
+  "license": "CC0"
+ },
+ "hiss": {
+  "name": "hiss",
+  "id": 146963,
+  "title": "catHisses1.wav by Zabuhailo",
+  "author": "Zabuhailo",
+  "file": "146963_2580450-hq.ogg",
+  "url": "https://freesound.org/people/Zabuhailo/sounds/146963/",
+  "license": "CC0"
+ },
+ "drip": {
+  "name": "drip",
+  "id": 568057,
+  "title": "Water Dripping.wav by Vittogram",
+  "author": "Vittogram",
+  "file": "568057_12456089-hq.ogg",
+  "url": "https://freesound.org/people/Vittogram/sounds/568057/",
+  "license": "CC0"
+ },
+ "scratch": {
+  "name": "scratch",
+  "id": 390869,
+  "title": "Scratching02.wav by nickyg11p",
+  "author": "nickyg11p",
+  "file": "390869_5956166-hq.ogg",
+  "url": "https://freesound.org/people/nickyg11p/sounds/390869/",
+  "license": "CC0"
+ },
+ "vent_breath": {
+  "name": "vent_breath",
+  "id": 422342,
+  "title": "heavy breathing.wav by BehanSean",
+  "author": "BehanSean",
+  "file": "422342_6613494-hq.ogg",
+  "url": "https://freesound.org/people/BehanSean/sounds/422342/",
+  "license": "CC0"
+ },
+ "creak": {
+  "name": "creak",
+  "id": 367053,
+  "title": "Wooden floor creak by TheBuilder15",
+  "author": "TheBuilder15",
+  "file": "367053_6090639-hq.ogg",
+  "url": "https://freesound.org/people/TheBuilder15/sounds/367053/",
+  "license": "CC0"
+ },
+ "latch": {
+  "name": "latch",
+  "id": 213404,
+  "title": "WoodDoorCloseLatch.wav by chewiesmissus",
+  "author": "chewiesmissus",
+  "file": "213404_3156517-hq.ogg",
+  "url": "https://freesound.org/people/chewiesmissus/sounds/213404/",
+  "license": "CC0"
+ },
+ "dog_bark": {
+  "name": "dog_bark",
+  "id": 581478,
+  "title": "Dogs Barking in Distance_Rural.wav by rvandemark",
+  "author": "rvandemark",
+  "file": "581478_11015511-hq.ogg",
+  "url": "https://freesound.org/people/rvandemark/sounds/581478/",
+  "license": "CC0"
+ },
+ "camera_beep": {
+  "name": "camera_beep",
+  "id": 459992,
+  "title": "Beep Short by florianreichelt",
+  "author": "florianreichelt",
+  "file": "459992_6253486-hq.ogg",
+  "url": "https://freesound.org/people/florianreichelt/sounds/459992/",
+  "license": "CC0"
+ },
+ "phone_ring": {
+  "name": "phone_ring",
+  "id": 275163,
+  "title": "Phone Old Landline Ringing by robotjay",
+  "author": "robotjay",
+  "file": "275163_476277-hq.ogg",
+  "url": "https://freesound.org/people/robotjay/sounds/275163/",
+  "license": "CC0"
+ },
+ "rain_roof": {
+  "name": "rain_roof",
+  "id": 333509,
+  "title": "January rain on a roof.aif by mmorgaine",
+  "author": "mmorgaine",
+  "file": "333509_5887515-hq.ogg",
+  "url": "https://freesound.org/people/mmorgaine/sounds/333509/",
+  "license": "CC0"
+ },
+ "hide_amb": {
+  "name": "hide_amb",
+  "id": 761024,
+  "title": "Very Quiet Indoor Roomtone by IENBA",
+  "author": "IENBA",
+  "file": "761024_9616576-hq.ogg",
+  "url": "https://freesound.org/people/IENBA/sounds/761024/",
+  "license": "CC0"
+ },
+ "boarder_hum": {
+  "name": "boarder_hum",
+  "id": 693937,
+  "title": "man humming.wav by tadiyan",
+  "author": "tadiyan",
+  "file": "693937_7369543-hq.ogg",
+  "url": "https://freesound.org/people/tadiyan/sounds/693937/",
+  "license": "CC0"
+ },
+ "night_amb": {
+  "name": "night_amb",
+  "id": 477863,
+  "title": "cherping summer night crickets.wav by Dashman71",
+  "author": "Dashman71",
+  "file": "477863_10100504-hq.ogg",
+  "url": "https://freesound.org/people/Dashman71/sounds/477863/",
+  "license": "CC0"
+ },
+ "phone_buzz": {
+  "name": "phone_buzz",
+  "id": 782969,
+  "title": "Good Phone Notification Sound by qubodup",
+  "author": "qubodup",
+  "file": "782969_71257-hq.ogg",
+  "url": "https://freesound.org/people/qubodup/sounds/782969/",
+  "license": "CC0"
+ },
+ "switch": {
+  "name": "switch",
+  "id": 788643,
+  "title": "Light Switch on by Philip_Berger",
+  "author": "Philip_Berger",
+  "file": "788643_11135759-hq.ogg",
+  "url": "https://freesound.org/people/Philip_Berger/sounds/788643/",
+  "license": "CC0"
+ },
+ "breaker": {
+  "name": "breaker",
+  "id": 131599,
+  "title": "Kill Switch (Large Breaker Switch) .WAV by EchoCinematics",
+  "author": "EchoCinematics",
+  "file": "131599_823769-hq.ogg",
+  "url": "https://freesound.org/people/EchoCinematics/sounds/131599/",
+  "license": "CC0"
+ },
+ "tv_static": {
+  "name": "tv_static",
+  "id": 721495,
+  "title": "Static TV Sound by synth2",
+  "author": "synth2",
+  "file": "721495_2381713-hq.ogg",
+  "url": "https://freesound.org/people/synth2/sounds/721495/",
+  "license": "CC0"
+ },
+ "microwave": {
+  "name": "microwave",
+  "id": 383791,
+  "title": "Microwave Cooking Running by deleted_user_7146007",
+  "author": "deleted_user_7146007",
+  "file": "383791_7146007-hq.ogg",
+  "url": "https://freesound.org/people/deleted_user_7146007/sounds/383791/",
+  "license": "CC0"
+ },
+ "fridge_hum": {
+  "name": "fridge_hum",
+  "id": 485953,
+  "title": "Refrigerator Hum by aunrea",
+  "author": "aunrea",
+  "file": "485953_7932944-hq.ogg",
+  "url": "https://freesound.org/people/aunrea/sounds/485953/",
+  "license": "CC0"
+ },
+ "ding": {
+  "name": "ding",
+  "id": 699188,
+  "title": "Microwave Ding by wormer2",
+  "author": "wormer2",
+  "file": "699188_2383863-hq.ogg",
+  "url": "https://freesound.org/people/wormer2/sounds/699188/",
+  "license": "CC0"
+ },
+ "power_down": {
+  "name": "power_down",
+  "id": 400194,
+  "title": "power cut by ninjatrappeur",
+  "author": "ninjatrappeur",
+  "file": "400194_6392380-hq.ogg",
+  "url": "https://freesound.org/people/ninjatrappeur/sounds/400194/",
+  "license": "CC0"
+ },
+ "door_slam": {
+  "name": "door_slam",
+  "id": 571797,
+  "title": "Door slamming hard by NachtmahrTV",
+  "author": "NachtmahrTV",
+  "file": "571797_5620304-hq.ogg",
+  "url": "https://freesound.org/people/NachtmahrTV/sounds/571797/",
+  "license": "CC0"
+ },
+ "far_steps": {
+  "name": "far_steps",
+  "id": 475339,
+  "title": "Footsteps_Upstairs.WAV by pkri",
+  "author": "pkri",
+  "file": "475339_2798390-hq.ogg",
+  "url": "https://freesound.org/people/pkri/sounds/475339/",
+  "license": "CC0"
+ },
+ "step_stairs": {
+  "name": "step_stairs",
+  "id": 398784,
+  "title": "footsteps - wood stairs 02.wav by Anthousai",
+  "author": "Anthousai",
+  "file": "398784_5923045-hq.ogg",
+  "url": "https://freesound.org/people/Anthousai/sounds/398784/",
+  "license": "CC0"
+ },
+ "step_tile": {
+  "name": "step_tile",
+  "id": 117631,
+  "title": "footstops - stone tile floor.wav by soundmary",
+  "author": "soundmary",
+  "file": "117631_1160789-hq.ogg",
+  "url": "https://freesound.org/people/soundmary/sounds/117631/",
+  "license": "CC0"
+ },
+ "thump": {
+  "name": "thump",
+  "id": 332667,
+  "title": "big thud3.wav by Reitanna",
+  "author": "Reitanna",
+  "file": "332667_950925-hq.ogg",
+  "url": "https://freesound.org/people/Reitanna/sounds/332667/",
+  "license": "CC0"
+ },
+ "whisper": {
+  "name": "whisper",
+  "id": 446580,
+  "title": "Whispers by Nicolas4677",
+  "author": "Nicolas4677",
+  "file": "446580_9134393-hq.ogg",
+  "url": "https://freesound.org/people/Nicolas4677/sounds/446580/",
+  "license": "CC0"
+ },
+ "fire_crackle": {
+  "name": "fire_crackle",
+  "id": 204348,
+  "title": "Crackling Fire by Sauron974",
+  "author": "Sauron974",
+  "file": "204348_152878-hq.ogg",
+  "url": "https://freesound.org/people/Sauron974/sounds/204348/",
+  "license": "CC0"
+ },
+ "fire_big": {
+  "name": "fire_big",
+  "id": 508110,
+  "title": "fire ambience, flames, crackles, pops, burning by ahriik",
+  "author": "ahriik",
+  "file": "508110_6657854-hq.ogg",
+  "url": "https://freesound.org/people/ahriik/sounds/508110/",
+  "license": "CC0"
+ },
+ "fire_ignite": {
+  "name": "fire_ignite",
+  "id": 186374,
+  "title": "Bonfire Being Lit by samararaine",
+  "author": "samararaine",
+  "file": "186374_2421128-hq.ogg",
+  "url": "https://freesound.org/people/samararaine/sounds/186374/",
+  "license": "CC0"
+ },
+ "match_strike": {
+  "name": "match_strike",
+  "id": 248237,
+  "title": "Match - Strike and Light 01.wav by JarredGibb",
+  "author": "JarredGibb",
+  "file": "248237_4056007-hq.ogg",
+  "url": "https://freesound.org/people/JarredGibb/sounds/248237/",
+  "license": "CC0"
+ },
+ "zipper": {
+  "name": "zipper",
+  "id": 438985,
+  "title": "Zipper for a tent or large bag by vintage2005",
+  "author": "vintage2005",
+  "file": "438985_4807538-hq.ogg",
+  "url": "https://freesound.org/people/vintage2005/sounds/438985/",
+  "license": "CC0"
+ },
+ "tent_rustle": {
+  "name": "tent_rustle",
+  "id": 569536,
+  "title": "Tent Frabic Moved by Hands.wav by bmacphail",
+  "author": "bmacphail",
+  "file": "569536_12816528-hq.ogg",
+  "url": "https://freesound.org/people/bmacphail/sounds/569536/",
+  "license": "CC0"
+ },
+ "twig_snap": {
+  "name": "twig_snap",
+  "id": 452570,
+  "title": "branch breaking forest twig snap crunch.wav by kyles",
+  "author": "kyles",
+  "file": "452570_612689-hq.ogg",
+  "url": "https://freesound.org/people/kyles/sounds/452570/",
+  "license": "CC0"
+ },
+ "owl": {
+  "name": "owl",
+  "id": 465697,
+  "title": "Owl Hoot by Breviceps",
+  "author": "Breviceps",
+  "file": "465697_9159316-hq.ogg",
+  "url": "https://freesound.org/people/Breviceps/sounds/465697/",
+  "license": "CC0"
+ },
+ "lake_lap": {
+  "name": "lake_lap",
+  "id": 614299,
+  "title": "Gentle waves on a lake by TheFlyFishingFilmmaker",
+  "author": "TheFlyFishingFilmmaker",
+  "file": "614299_6501596-hq.ogg",
+  "url": "https://freesound.org/people/TheFlyFishingFilmmaker/sounds/614299/",
+  "license": "CC0"
+ },
+ "step_leaves": {
+  "name": "step_leaves",
+  "id": 218305,
+  "title": "01-20 Footsteps, sneakers on dry leaves.wav by SpliceSound",
+  "author": "SpliceSound",
+  "file": "218305_1480854-hq.ogg",
+  "url": "https://freesound.org/people/SpliceSound/sounds/218305/",
+  "license": "CC0"
+ },
+ "step_gravel": {
+  "name": "step_gravel",
+  "id": 274832,
+  "title": "Gravel road walk, .wav by rempen",
+  "author": "rempen",
+  "file": "274832_5239381-hq.ogg",
+  "url": "https://freesound.org/people/rempen/sounds/274832/",
+  "license": "CC0"
+ },
+ "step_grass": {
+  "name": "step_grass",
+  "id": 206030,
+  "title": "footsteps grass.wav by Yuval",
+  "author": "Yuval",
+  "file": "206030_770707-hq.ogg",
+  "url": "https://freesound.org/people/Yuval/sounds/206030/",
+  "license": "CC0"
+ },
+ "step_mud": {
+  "name": "step_mud",
+  "id": 231317,
+  "title": "Footsteps-Mud&Grass by jonccox",
+  "author": "jonccox",
+  "file": "231317_3261532-hq.ogg",
+  "url": "https://freesound.org/people/jonccox/sounds/231317/",
+  "license": "CC0"
+ },
+ "step_needles": {
+  "name": "step_needles",
+  "id": 162620,
+  "title": "Walking_In_The_Forest by nathanaelsams",
+  "author": "nathanaelsams",
+  "file": "162620_2111976-hq.ogg",
+  "url": "https://freesound.org/people/nathanaelsams/sounds/162620/",
+  "license": "CC0"
+ },
+ "wood_drop": {
+  "name": "wood_drop",
+  "id": 681416,
+  "title": "wooden log drop by ventousawins",
+  "author": "ventousawins",
+  "file": "681416_14819331-hq.ogg",
+  "url": "https://freesound.org/people/ventousawins/sounds/681416/",
+  "license": "CC0"
+ },
+ "pen_scratch": {
+  "name": "pen_scratch",
+  "id": 234016,
+  "title": "Writing On Paper.wav by rivernile7",
+  "author": "rivernile7",
+  "file": "234016_3735801-hq.ogg",
+  "url": "https://freesound.org/people/rivernile7/sounds/234016/",
+  "license": "CC0"
+ },
+ "camp_amb": {
+  "name": "camp_amb",
+  "id": 532301,
+  "title": "Night Woods by widgetstudios",
+  "author": "widgetstudios",
+  "file": "532301_2669618-hq.ogg",
+  "url": "https://freesound.org/people/widgetstudios/sounds/532301/",
+  "license": "CC0"
+ },
+ "dusk_amb": {
+  "name": "dusk_amb",
+  "id": 509937,
+  "title": "birds singing in the evening forest by titi2",
+  "author": "titi2",
+  "file": "509937_311479-hq.ogg",
+  "url": "https://freesound.org/people/titi2/sounds/509937/",
+  "license": "CC0"
+ },
+ "lantern_creak": {
+  "name": "lantern_creak",
+  "id": 411530,
+  "title": "Lantern swinging.wav by happy_boozer",
+  "author": "happy_boozer",
+  "file": "411530_7117788-hq.ogg",
+  "url": "https://freesound.org/people/happy_boozer/sounds/411530/",
+  "license": "CC0"
+ },
+ "stinger_low": {
+  "name": "stinger_low",
+  "id": 222517,
+  "title": "Dramatic Hit by qubodup",
+  "author": "qubodup",
+  "file": "222517_71257-hq.ogg",
+  "url": "https://freesound.org/people/qubodup/sounds/222517/",
+  "license": "CC0"
+ },
+ "tent_flap": {
+  "name": "tent_flap",
+  "id": 569537,
+  "title": "Tent Fabric Flapping in Wind Ambient.wav by bmacphail",
+  "author": "bmacphail",
+  "file": "569537_12816528-hq.ogg",
+  "url": "https://freesound.org/people/bmacphail/sounds/569537/",
+  "license": "CC0"
+ },
+ "tent_flap_light": {
+  "name": "tent_flap_light",
+  "id": 569538,
+  "title": "Tent Fabric Blow in Light Wind.wav by bmacphail",
+  "author": "bmacphail",
+  "file": "569538_12816528-hq.ogg",
+  "url": "https://freesound.org/people/bmacphail/sounds/569538/",
+  "license": "CC0"
+ },
+ "insects_night": {
+  "name": "insects_night",
+  "id": 751465,
+  "title": "Crickets chirping in the Night at the Forest 001 by Borgory",
+  "author": "Borgory",
+  "file": "751465_801011-hq.ogg",
+  "url": "https://freesound.org/people/Borgory/sounds/751465/",
+  "license": "CC0"
+ },
+ "lantern_hiss": {
+  "name": "lantern_hiss",
+  "id": 159386,
+  "title": "Propane Lantern by clairinski",
+  "author": "clairinski",
+  "file": "159386_2379373-hq.ogg",
+  "url": "https://freesound.org/people/clairinski/sounds/159386/",
+  "license": "CC0"
+ },
+ "bag_rustle": {
+  "name": "bag_rustle",
+  "id": 617019,
+  "title": "Rustle of rough fabric by dynamique",
+  "author": "dynamique",
+  "file": "617019_456862-hq.ogg",
+  "url": "https://freesound.org/people/dynamique/sounds/617019/",
+  "license": "CC0"
+ },
+ "splash": {
+  "name": "splash",
+  "id": 280220,
+  "title": "jump-into-water-02.flac by yurkobb",
+  "author": "yurkobb",
+  "file": "280220_2023784-hq.ogg",
+  "url": "https://freesound.org/people/yurkobb/sounds/280220/",
+  "license": "CC0"
+ },
+ "splash_small": {
+  "name": "splash_small",
+  "id": 398032,
+  "title": "Splash by swordofkings128",
+  "author": "swordofkings128",
+  "file": "398032_7586736-hq.ogg",
+  "url": "https://freesound.org/people/swordofkings128/sounds/398032/",
+  "license": "CC0"
+ },
+ "paddle": {
+  "name": "paddle",
+  "id": 702386,
+  "title": "Water Paddle Splashing rowing in a canoe by egeexyz",
+  "author": "egeexyz",
+  "file": "702386_12034339-hq.ogg",
+  "url": "https://freesound.org/people/egeexyz/sounds/702386/",
+  "license": "CC0"
+ },
+ "wood_chop": {
+  "name": "wood_chop",
+  "id": 536736,
+  "title": "Chop.ogg by egomassive",
+  "author": "egomassive",
+  "file": "536736_1415754-hq.ogg",
+  "url": "https://freesound.org/people/egomassive/sounds/536736/",
+  "license": "CC0"
+ },
+ "tape_click": {
+  "name": "tape_click",
+  "id": 403247,
+  "title": "Tape Deck Buttons and Switches by Nekkowe",
+  "author": "Nekkowe",
+  "file": "403247_4497285-hq.ogg",
+  "url": "https://freesound.org/people/Nekkowe/sounds/403247/",
+  "license": "CC0"
+ },
+ "rope_creak": {
+  "name": "rope_creak",
+  "id": 664929,
+  "title": "rope leathery creaking.wav by vestibule-door",
+  "author": "vestibule-door",
+  "file": "664929_14100561-hq.ogg",
+  "url": "https://freesound.org/people/vestibule-door/sounds/664929/",
+  "license": "CC0"
+ },
+ "hand_slap": {
+  "name": "hand_slap",
+  "id": 495118,
+  "title": "Wet Splat 1.mp3 by nebulasnails",
+  "author": "nebulasnails",
+  "file": "495118_2723982-hq.ogg",
+  "url": "https://freesound.org/people/nebulasnails/sounds/495118/",
+  "license": "CC0"
+ },
+ "flare": {
+  "name": "flare",
+  "id": 675636,
+  "title": "S31-28 Flares gun fires; shells fall to floor.wav by craigsmith",
+  "author": "craigsmith",
+  "file": "675636_2524442-hq.ogg",
+  "url": "https://freesound.org/people/craigsmith/sounds/675636/",
+  "license": "CC0"
+ },
+ "birds_day": {
+  "name": "birds_day",
+  "id": 634511,
+  "title": "Spring Birds & Woodpeckers (Loop) by Resaural",
+  "author": "Resaural",
+  "file": "634511_9662992-hq.ogg",
+  "url": "https://freesound.org/people/Resaural/sounds/634511/",
+  "license": "CC0"
+ },
+ "underwater": {
+  "name": "underwater",
+  "id": 504641,
+  "title": "Underwater Ambience by Fission9",
+  "author": "Fission9",
+  "file": "504641_9395330-hq.ogg",
+  "url": "https://freesound.org/people/Fission9/sounds/504641/",
+  "license": "CC0"
+ },
+ "mus_cozy": {
+  "name": "mus_cozy",
+  "id": 421737,
+  "title": "mus_AccousticCalm.wav by haniebal",
+  "author": "haniebal",
+  "file": "421737_1871454-hq.ogg",
+  "url": "https://freesound.org/people/haniebal/sounds/421737/",
+  "license": "CC0"
+ },
+ "mus_unease": {
+  "name": "mus_unease",
+  "id": 744098,
+  "title": "Lake Night.wav by ChristmasKrumble666",
+  "author": "ChristmasKrumble666",
+  "file": "744098_5820974-hq.ogg",
+  "url": "https://freesound.org/people/ChristmasKrumble666/sounds/744098/",
+  "license": "CC0"
+ },
+ "mus_dawn": {
+  "name": "mus_dawn",
+  "id": 331873,
+  "title": "PNO Loop.wav by furbyguy",
+  "author": "furbyguy",
+  "file": "331873_5829171-hq.ogg",
+  "url": "https://freesound.org/people/furbyguy/sounds/331873/",
+  "license": "CC0"
+ },
+ "step_dock": {
+  "name": "step_dock",
+  "id": 636080,
+  "title": "Walking On Wood Dock (rainforest, Hawaii) by coalcon",
+  "author": "coalcon",
+  "file": "636080_3320549-hq.ogg",
+  "url": "https://freesound.org/people/coalcon/sounds/636080/",
+  "license": "CC0"
+ }
+}

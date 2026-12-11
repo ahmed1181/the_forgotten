@@ -1,0 +1,4 @@
+# Optional: enables sound (footsteps, heartbeat, ambience, monster). The game runs without it.
+# pygame-ce is the maintained fork of pygame: same "import pygame", but it has installers
+# for newer Python versions (3.14) where plain "pygame" fails to build.
+pygame-ce>=2.5

@@ -1,0 +1,4 @@
+﻿# Optional: lets Episode 1's noise bar react to your real microphone (menu > Settings > USE MY MICROPHONE).
+# Privacy: the game only ever computes one loudness number per sound block and throws the block away.
+# Nothing is saved, recorded, uploaded or shown. On Windows, allow microphone access for the terminal/app.
+sounddevice>=0.4

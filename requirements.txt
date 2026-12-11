@@ -1,0 +1,9 @@
+# Exact versions the game was tested with (Python 3.14, Windows 10).
+glfw==2.11.0
+PyOpenGL==3.1.10
+numpy==2.5.0
+Pillow==12.2.0
+# Sound, and the SKY CANYON cabinet. (pygame-ce, not pygame: plain pygame does not install on Python 3.14.)
+pygame-ce==2.5.8
+# SKY CANYON's optional motion controller (MPU6050 over USB)
+pyserial==3.5
